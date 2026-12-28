@@ -1,0 +1,11 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+
+# Local settings and demo logins: never commit
+.env
+.env.local
+*.local.json
