@@ -1,0 +1,66 @@
+@import 'tailwindcss';
+
+/* The TaskMagix "RGB" palette (its default theme), in its light and dark version. */
+:root {
+  color-scheme: light dark;
+  --background: light-dark(#f4f6fb, #0e1118);
+  --surface: light-dark(#ffffff, #151a25);
+  --foreground: light-dark(#14141c, #eef1f8);
+  --muted: light-dark(#eeeef5, #1c2230);
+  --muted-foreground: light-dark(#5b5b70, #a9b3c9);
+  --border: light-dark(#cdd3e6, #2e3650);
+  --primary: light-dark(#6d28d9, #a78bfa);
+  --primary-foreground: light-dark(#ffffff, #07070b);
+  --danger: light-dark(#cf2121, #f87171);
+  --ring: light-dark(#3b82f6, #22d3ee);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-danger: var(--danger);
+  --color-ring: var(--ring);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+.brand-panel {
+  background:
+    radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--primary) 22%, transparent), transparent 60%),
+    radial-gradient(90% 70% at 100% 100%, color-mix(in srgb, var(--ring) 18%, transparent), transparent 60%),
+    var(--background);
+  border-right: 1px solid var(--border);
+}
+
+.brand-text {
+  display: block;
+  color: var(--primary);
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  background: var(--surface);
+  box-shadow: 0 14px 32px -18px color-mix(in srgb, var(--ring) 50%, transparent);
+}

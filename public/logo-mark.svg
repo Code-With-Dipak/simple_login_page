@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="290 30 1100 770" role="img" aria-label="TaskMagix">
+  <defs>
+    <!-- Step 126 part 18: the owner's new RGB mark (2026-12-22), the same shape as the part 12
+         mark, in blue → violet → pink. -->
+    <linearGradient id="tm-bar" gradientUnits="userSpaceOnUse" x1="310" y1="300" x2="1062" y2="300">
+      <stop offset="0" stop-color="#00d8ff"/>
+      <stop offset="0.4" stop-color="#1a7cff"/>
+      <stop offset="0.75" stop-color="#0a3cff"/>
+      <stop offset="1" stop-color="#2a1fd0"/>
+    </linearGradient>
+    <linearGradient id="tm-stem" gradientUnits="userSpaceOnUse" x1="600" y1="380" x2="560" y2="760">
+      <stop offset="0" stop-color="#1a24c8"/>
+      <stop offset="0.45" stop-color="#1e5bff"/>
+      <stop offset="1" stop-color="#0aa8f5"/>
+    </linearGradient>
+    <linearGradient id="tm-check" gradientUnits="userSpaceOnUse" x1="760" y1="690" x2="1368" y2="262">
+      <stop offset="0" stop-color="#3a14f0"/>
+      <stop offset="0.45" stop-color="#8a2cff"/>
+      <stop offset="1" stop-color="#ff3d9a"/>
+    </linearGradient>
+    <linearGradient id="tm-leg" gradientUnits="userSpaceOnUse" x1="1140" y1="320" x2="1290" y2="780">
+      <stop offset="0" stop-color="#6a1290"/>
+      <stop offset="0.5" stop-color="#e0249a"/>
+      <stop offset="1" stop-color="#ff1a78"/>
+    </linearGradient>
+    <linearGradient id="tm-fold" gradientUnits="userSpaceOnUse" x1="880" y1="375" x2="1000" y2="470">
+      <stop offset="0" stop-color="#1a0a8a"/>
+      <stop offset="1" stop-color="#3a1ad6"/>
+    </linearGradient>
+    <linearGradient id="tm-star" gradientUnits="userSpaceOnUse" x1="1135" y1="155" x2="1368" y2="155">
+      <stop offset="0" stop-color="#2f4bff"/>
+      <stop offset="0.5" stop-color="#8a2cff"/>
+      <stop offset="1" stop-color="#ff2d95"/>
+    </linearGradient>
+    <filter id="tm-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14" result="blur"/>
+      <feFlood flood-color="#6a3cff" flood-opacity="0.4"/>
+      <feComposite in2="blur" operator="in" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#tm-glow)" stroke-linejoin="round">
+    <!-- T stem -->
+    <path d="M540 378 L742 378 Q712 392 700 420 L526 748 Q517 764 517 742 L517 402 Q517 378 540 378 Z" fill="url(#tm-stem)"/>
+    <!-- M right leg -->
+    <path d="M1125 440 L1297 290 L1297 760 Q1297 786 1278 770 L1137 642 Q1125 631 1125 612 Z" fill="url(#tm-leg)"/>
+    <!-- fold under the bar -->
+    <path d="M870 372 L1062 372 L978 466 Q970 474 960 464 Z" fill="url(#tm-fold)"/>
+    <!-- T top bar -->
+    <path d="M310 372 L468 254 Q484 242 506 242 L902 242 Q934 242 956 264 L1062 372 Z" fill="url(#tm-bar)" stroke="url(#tm-bar)" stroke-width="6"/>
+    <!-- check mark (also the M's first stroke) -->
+    <path d="M766 446 Q786 436 812 442 L958 512 L1235 262 L1368 262 L948 682 Q932 698 914 684 L760 484 Q748 462 766 446 Z" fill="url(#tm-check)" stroke="url(#tm-check)" stroke-width="10"/>
+    <!-- sparkle -->
+    <path d="M1250 50 Q1258 142 1368 155 Q1258 168 1250 260 Q1242 168 1135 155 Q1242 142 1250 50 Z" fill="url(#tm-star)"/>
+  </g>
+</svg>
