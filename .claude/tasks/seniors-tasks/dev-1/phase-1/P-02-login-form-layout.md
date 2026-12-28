@@ -7,7 +7,7 @@
 - **Created By:** Senior Developer
 - **Assigned Developer:** Dev 1
 - **Status:** Done in the repository on 2026-12-28 (TaskMagix has the live status and was not changed from here)
-- **Branch / PR:** `feature/p-02-login-form-layout`, [PR #]()
+- **Branch / PR:** `feature/p-02-login-form-layout`, PR not opened yet
 - **Technology Stack:** Next.js 16.5.1, React 19.3.1, TypeScript 6.0.3, Tailwind CSS 4.3.3, react-hook-form ^7.93.0, zod ^4.6.7. Source: [package.json](../../../../../package.json) and [README.md](../../../../../README.md). TaskMagix has no Technology Stack field.
 
 ## Description
