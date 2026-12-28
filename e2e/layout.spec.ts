@@ -25,6 +25,16 @@ for (const [width, height, colorScheme] of [
       expect(box.height).toBeGreaterThanOrEqual(44);
       expect(box.x + box.width).toBeLessThanOrEqual(width);
     }
+    // Email, password, button: one under the other, with the same left edge and width.
+    const [email, password, submit] = await Promise.all(
+      [login.email, login.password, login.submit].map(async (control) => (await control.boundingBox())!),
+    );
+    expect(password.y).toBeGreaterThan(email.y + email.height);
+    expect(submit.y).toBeGreaterThan(password.y + password.height);
+    for (const box of [password, submit]) {
+      expect(box.x).toBeCloseTo(email.x, 0);
+      expect(box.width).toBeCloseTo(email.width, 0);
+    }
     await page.screenshot({ path: `test-results/screens/login-${width}.png`, fullPage: true });
   });
 }
